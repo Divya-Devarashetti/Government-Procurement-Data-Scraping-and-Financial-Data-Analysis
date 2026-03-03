@@ -1,6 +1,6 @@
 WEB SCRAPING:
 
-Collected information and shows output from different sources using requests and beautiful soup.
+Collected information and shows output from different web sites using requests and beautiful soup.
 
 
 NER USING SPACY MODEL:
@@ -11,5 +11,6 @@ Named Entity Recognition(NER) using spacy. Named entity recognition (NER) is the
 DATA VISUALIZATION FOR TIME SERIES:
 
 Data visualization-time series taken WIKI/GOOGL data shown in different plots such as timeseries, subplots, bargraph, intervals.
+
 
 
